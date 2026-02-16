@@ -1,6 +1,6 @@
 # hotel-app
 
-Application web de gestion d'hôtel développée avec **Python**, **Streamlit** et **SQLite**.
+Application web de gestion d'hôtel développée avec **Python**, **Streamlit** et **SQLite** avec un collègue.
 
 ## 🎯 Objectif
 
